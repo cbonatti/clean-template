@@ -1,0 +1,11 @@
+global using MyTemplaceX.Application.Abstractions.Caching;
+global using MyTemplaceX.Domain.Entities;
+global using MyTemplaceX.Infrastructure.AzureBlob;
+global using MyTemplaceX.Infrastructure.AzureBlob.Client.Interfaces;
+global using MyTemplaceX.Infrastructure.Caching;
+global using MyTemplaceX.Infrastructure.Caching.Membership;
+global using MyTemplaceX.Infrastructure.Caching.Organizations;
+global using MyTemplaceX.Infrastructure.Email;
+global using MyTemplaceX.Infrastructure.Persistence;
+global using MyTemplaceX.Infrastructure.Persistence.Dapper;
+global using MyTemplaceX.Infrastructure.Persistence.Repositories;

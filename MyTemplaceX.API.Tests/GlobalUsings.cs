@@ -1,0 +1,11 @@
+global using MyTemplaceX.Application.Abstractions.Blob;
+global using MyTemplaceX.Application.Abstractions.Caching;
+global using MyTemplaceX.Application.Abstractions.Email;
+global using MyTemplaceX.Domain.Entities;
+global using MyTemplaceX.Domain.Exceptions;
+global using MyTemplaceX.Infrastructure.AzureBlob;
+global using MyTemplaceX.Infrastructure.AzureBlob.Client;
+global using MyTemplaceX.Infrastructure.AzureBlob.Client.Interfaces;
+global using MyTemplaceX.Infrastructure.Email;
+global using MyTemplaceX.Infrastructure.Persistence;
+global using MyTemplaceX.Infrastructure.Persistence.Repositories;
