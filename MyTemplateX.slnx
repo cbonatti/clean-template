@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="MyTemplateX.API.Tests/MyTemplateX.API.Tests.csproj" />
+  <Project Path="MyTemplateX.API/MyTemplateX.API.csproj" />
+  <Project Path="MyTemplateX.Application.Tests/MyTemplateX.Application.Tests.csproj" />
+  <Project Path="MyTemplateX.Application/MyTemplateX.Application.csproj" />
+  <Project Path="MyTemplateX.Contracts/MyTemplateX.Contracts.csproj" />
+  <Project Path="MyTemplateX.Domain.Tests/MyTemplateX.Domain.Tests.csproj" />
+  <Project Path="MyTemplateX.Domain/MyTemplateX.Domain.csproj" />
+  <Project Path="MyTemplateX.Infrastructure.Tests/MyTemplateX.Infrastructure.Tests.csproj" />
+  <Project Path="MyTemplateX.Infrastructure/MyTemplateX.Infrastructure.csproj" />
+  <Project Path="MyTemplateX.Tests.Common/MyTemplateX.Tests.Common.csproj" />
+</Solution>

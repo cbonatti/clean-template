@@ -1,0 +1,11 @@
+global using MyTemplateX.Application.Abstractions.Blob;
+global using MyTemplateX.Application.Abstractions.Caching;
+global using MyTemplateX.Application.Abstractions.Email;
+global using MyTemplateX.Domain.Entities;
+global using MyTemplateX.Domain.Exceptions;
+global using MyTemplateX.Infrastructure.AzureBlob;
+global using MyTemplateX.Infrastructure.AzureBlob.Client;
+global using MyTemplateX.Infrastructure.AzureBlob.Client.Interfaces;
+global using MyTemplateX.Infrastructure.Email;
+global using MyTemplateX.Infrastructure.Persistence;
+global using MyTemplateX.Infrastructure.Persistence.Repositories;
